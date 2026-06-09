@@ -1,0 +1,23 @@
+@import './reset.css';
+@import './tokens.css';
+@import './layout.css';
+@import './components.css';
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--size-base);
+  line-height: 1.6;
+  color: var(--text-on-light);
+  background-color: var(--bg-light);
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  line-height: 1.1;
+  font-weight: 700;
+}
+
+/* Offset anchor jumps so fixed nav doesn't cover headings */
+:target { scroll-margin-top: var(--nav-height); }
+
+main > section { scroll-margin-top: var(--nav-height); }

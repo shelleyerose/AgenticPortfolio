@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Geometric Bauhaus portrait placeholder">
+  <rect width="320" height="320" fill="#111111"/>
+  <!-- yellow face circle -->
+  <circle cx="160" cy="140" r="92" fill="#F5C800"/>
+  <!-- blue quarter accent -->
+  <path d="M160 48 A92 92 0 0 1 252 140 L160 140 Z" fill="#1B4FD8"/>
+  <!-- red compositional bar -->
+  <rect x="0" y="232" width="320" height="36" fill="#D72B2B"/>
+  <!-- black structural line -->
+  <rect x="60" y="0" width="6" height="320" fill="#111111" opacity="0.0"/>
+  <line x1="0" y1="232" x2="320" y2="232" stroke="#F7F5F0" stroke-width="3"/>
+  <!-- white dot -->
+  <circle cx="120" cy="120" r="10" fill="#F7F5F0"/>
+</svg>
